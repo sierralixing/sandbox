@@ -55,3 +55,9 @@ ul { list-style: none; padding: 0; margin: 12px 0 0; }
 li { display: flex; justify-content: space-between; align-items: center; padding: 6px 0; cursor: pointer; }
 li.done span { text-decoration: line-through; color: var(--muted); }
 li button { background: transparent; color: var(--muted); padding: 2px 8px; }
+
+.hamster-card { text-align: center; }
+.hamster { width: 180px; cursor: pointer; transition: transform .2s; }
+.hamster:hover { transform: rotate(-4deg) scale(1.05); }
+.hamster.hop { animation: hop .5s ease; }
+@keyframes hop { 30% { transform: translateY(-28px); } 60% { transform: translateY(0); } 75% { transform: translateY(-8px); } }

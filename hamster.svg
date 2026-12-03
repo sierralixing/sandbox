@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 180" role="img" aria-label="A cartoon hamster">
+  <!-- ears -->
+  <circle cx="58" cy="52" r="20" fill="#d9925b"/>
+  <circle cx="58" cy="52" r="11" fill="#f4b6b0"/>
+  <circle cx="142" cy="52" r="20" fill="#d9925b"/>
+  <circle cx="142" cy="52" r="11" fill="#f4b6b0"/>
+  <!-- body -->
+  <ellipse cx="100" cy="112" rx="72" ry="58" fill="#e8a46a"/>
+  <!-- belly / face patch -->
+  <ellipse cx="100" cy="126" rx="48" ry="40" fill="#fbe7d0"/>
+  <!-- cheeks -->
+  <ellipse cx="62" cy="112" rx="20" ry="16" fill="#fbe7d0"/>
+  <ellipse cx="138" cy="112" rx="20" ry="16" fill="#fbe7d0"/>
+  <circle cx="64" cy="114" r="7" fill="#f7a8a0" opacity=".7"/>
+  <circle cx="136" cy="114" r="7" fill="#f7a8a0" opacity=".7"/>
+  <!-- eyes -->
+  <circle cx="80" cy="94" r="8" fill="#2b1d14"/>
+  <circle cx="120" cy="94" r="8" fill="#2b1d14"/>
+  <circle cx="83" cy="91" r="2.5" fill="#fff"/>
+  <circle cx="123" cy="91" r="2.5" fill="#fff"/>
+  <!-- nose and mouth -->
+  <ellipse cx="100" cy="106" rx="5" ry="3.5" fill="#e0707a"/>
+  <path d="M100 109 v6 M100 115 q-6 6 -11 1 M100 115 q6 6 11 1" stroke="#2b1d14" stroke-width="2" fill="none" stroke-linecap="round"/>
+  <!-- whiskers -->
+  <g stroke="#8a6248" stroke-width="1.5" stroke-linecap="round">
+    <path d="M78 108 l-26 -4 M78 112 l-26 4"/>
+    <path d="M122 108 l26 -4 M122 112 l26 4"/>
+  </g>
+  <!-- paws holding a seed -->
+  <ellipse cx="100" cy="146" rx="8" ry="11" fill="#5b4a3a"/>
+  <ellipse cx="100" cy="146" rx="3" ry="7" fill="#d8cbb8"/>
+  <ellipse cx="86" cy="148" rx="9" ry="7" fill="#f4b6b0"/>
+  <ellipse cx="114" cy="148" rx="9" ry="7" fill="#f4b6b0"/>
+  <!-- feet -->
+  <ellipse cx="72" cy="168" rx="12" ry="6" fill="#f4b6b0"/>
+  <ellipse cx="128" cy="168" rx="12" ry="6" fill="#f4b6b0"/>
+</svg>

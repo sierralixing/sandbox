@@ -56,3 +56,11 @@ document.getElementById('todo-form').onsubmit = (e) => {
   renderTodos();
 };
 renderTodos();
+
+// Hamster hop
+const hamster = document.getElementById('hamster');
+hamster.onclick = () => {
+  hamster.classList.remove('hop');
+  void hamster.offsetWidth; // restart the animation
+  hamster.classList.add('hop');
+};
