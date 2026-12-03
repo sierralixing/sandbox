@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Sandbox</title>
-  <link rel="stylesheet" href="style.css?v=2">
+  <link rel="stylesheet" href="style.css?v=3">
 </head>
 <body>
   <main>
@@ -12,8 +12,9 @@
     <p class="hint">Click the title to edit it. Everything here is yours to break.</p>
 
     <section class="card hamster-card">
+      <div class="bubble" id="bubble" aria-live="polite">Hi! Click me.</div>
       <img src="hamster.svg" alt="A cartoon hamster holding a seed" class="hamster" id="hamster">
-      <p class="hint">Click the hamster.</p>
+      <p class="hint">Click the hamster. Hops: <span id="hops">0</span></p>
     </section>
 
     <section class="card">
@@ -42,6 +43,6 @@
       <ul id="todos"></ul>
     </section>
   </main>
-  <script src="script.js?v=2"></script>
+  <script src="script.js?v=3"></script>
 </body>
 </html>

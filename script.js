@@ -59,7 +59,19 @@ renderTodos();
 
 // Hamster hop
 const hamster = document.getElementById('hamster');
+const bubble = document.getElementById('bubble');
+const hopsEl = document.getElementById('hops');
+const sayings = [
+  'Wheee!', 'Got any seeds?', 'I am very fast.', 'Cheeks: full.',
+  'Boing!', 'Nap time soon.', 'Is that a carrot?', 'Again! Again!',
+];
+let hops = load('hops', 0);
+hopsEl.textContent = hops;
 hamster.onclick = () => {
+  hops++;
+  hopsEl.textContent = hops;
+  save('hops', hops);
+  bubble.textContent = sayings[Math.floor(Math.random() * sayings.length)];
   hamster.classList.remove('hop');
   void hamster.offsetWidth; // restart the animation
   hamster.classList.add('hop');
